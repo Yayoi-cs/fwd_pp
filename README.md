@@ -1,4 +1,6 @@
 ## Ex:)
+
+```
 asm[00]> ADD R1,R2,R3
 [*] ASM: ADD R1,R2,R3 -> 0x3231
 asm[01]> SUB R4,R1,R2
@@ -45,3 +47,4 @@ Regs: R0=0 R1=0 R2=0 R3=0 R4=0 R5=0 R6=0 R7=0
 [*] WB: R6=0
 [Cycle 8 @ PC: 4]
 Regs: R0=0 R1=0 R2=0 R3=0 R4=0 R5=0 R6=0 R7=0
+```
